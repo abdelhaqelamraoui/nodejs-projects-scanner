@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+.env
+.vscode/
+.DS_Store
+node_modules/
+build/
+*.log
+coverage/
+.idea/   
+*.iml
+*.swp
+.vscode/
+scanned_folder.txt
+nodejs_projects.txt
+NodeJSProjectScanner.spec
